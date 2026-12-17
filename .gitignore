@@ -1,0 +1,3 @@
+benchmark
+*.exe
+__pycache__/
